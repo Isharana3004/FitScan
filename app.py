@@ -20,6 +20,11 @@ def load_json(name):
 
 
 st.set_page_config(page_title="FitScan", page_icon="🏋️", layout="wide")
+st.markdown(
+    "<style>.stDeployButton, .stAppDeployButton, "
+    "[data-testid='stAppDeployButton'] {display: none !important;}</style>",
+    unsafe_allow_html=True,
+)
 st.title("FitScan: body shape, diet and workout planner")
 st.caption(
     "Estimates only, not medical advice. Photos are processed in memory and not stored. "
